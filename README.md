@@ -27,6 +27,6 @@ Plus, exploring different areas of technology, including **Artificial Intelligen
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/alishba-fatima0509) . [alishbafatima371@gmail.com](mailto:alishbafatima371@gmail.com) . [GitHub](https://github.com/Alishba-Fatimaa)
+[LinkedIn](https://www.linkedin.com/in/alishba-fatima0509) . [GitHub](https://github.com/Alishba-Fatimaa) .[alishbafatima371@gmail.com](mailto:alishbafatima371@gmail.com)
 
 ---
