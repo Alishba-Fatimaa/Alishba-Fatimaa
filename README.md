@@ -11,9 +11,7 @@ Plus, exploring different areas of technology, including **Artificial Intelligen
 ## Stack
 
 - **Languages** — C++ · HTML · CSS
-
 - **Programming Concepts** — Object-Oriented Programming · Encapsulation · Inheritance · Polymorphism · Abstraction
-
 - **Tools** — Dev-C++ · Git · GitHub
 
 ---
@@ -27,6 +25,6 @@ Plus, exploring different areas of technology, including **Artificial Intelligen
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/alishba-fatima0509) . [GitHub](https://github.com/Alishba-Fatimaa) .[alishbafatima371@gmail.com](mailto:alishbafatima371@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/alishba-fatima0509) . [GitHub](https://github.com/Alishba-Fatimaa) . [alishbafatima371@gmail.com](mailto:alishbafatima371@gmail.com)
 
 ---
